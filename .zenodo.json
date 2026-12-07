@@ -1,0 +1,51 @@
+{
+  "title": "Academic stress and self-reported stimulant medication exposure among health sciences students: a cross-sectional study — analysis code and aggregated results",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "de Castro, Nauber Lopes",
+      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil",
+      "orcid": "0009-0006-0668-1558"
+    },
+    {
+      "name": "dos Santos, Evelyn Ferreira",
+      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil",
+      "orcid": "0009-0002-4191-9948"
+    },
+    {
+      "name": "Lima, Lohana da Costa",
+      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil"
+    },
+    {
+      "name": "de Almeida, Alexandre Silva",
+      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil",
+      "orcid": "0000-0002-4062-2504"
+    },
+    {
+      "name": "Cardoso, Carlos Eduardo",
+      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil",
+      "orcid": "0000-0002-1948-600X"
+    },
+    {
+      "name": "Paiva, Sonia da Silva",
+      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil"
+    },
+    {
+      "name": "Rapagnã, Luciano Carvalho",
+      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil"
+    }
+  ],
+  "description": "Python analysis pipeline, aggregated result tables, data dictionary and figures for a cross-sectional questionnaire study (n = 173) of undergraduate health sciences students in Araruama, Brazil, examining the association between perceived academic stress and self-reported stimulant medication exposure. Individual-level data are not included; a de-identified dataset is deposited separately on Zenodo under restricted access and is available on reasonable request.",
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "academic stress",
+    "stimulant medications",
+    "health sciences students",
+    "psychotropic medications",
+    "examinations",
+    "student mental health",
+    "cross-sectional studies"
+  ]
+}

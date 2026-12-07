@@ -1,0 +1,9 @@
+# Individual-level data are never committed (restricted access on Zenodo)
+dados/*.xlsx
+dados/*.xls
+dados/*.csv
+!dados/dicionario_variaveis.csv
+*.tiff
+__pycache__/
+*.pyc
+~$*

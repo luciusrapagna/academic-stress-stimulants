@@ -1,0 +1,115 @@
+﻿variavel,tipo,n_valido,n_categorias
+1. Faixa etária,item do questionário (original),173,5
+2. Gênero,item do questionário (original),173,2
+3. Estado civil,item do questionário (original),173,4
+4. Possui filhos?,item do questionário (original),173,2
+6. Você trabalha para custear seus estudos?,item do questionário (original),173,3
+7. Qual é o seu curso de graduação?,item do questionário (original),173,21
+8. Em qual período do curso você está atualmente?,item do questionário (original),173,10
+9. Você possui alguma formação acadêmica anterior?,item do questionário (original),173,47
+10. Você já fez uso de medicamentos calmantes ou estimulantes?,item do questionário (original),171,2
+"11. Caso tenha feito uso, qual medicamento utilizou? (Marque todas as opções que se aplicam)",item do questionário (original),80,50
+12. Como começou a utilizar esse medicamento?,item do questionário (original),78,9
+13. Há quanto tempo você utiliza o medicamento?,item do questionário (original),78,4
+"14. Nos últimos 12 meses, com qual frequência você utilizou o medicamento?",item do questionário (original),77,4
+15. Você costuma utilizar o medicamento antes de provas?,item do questionário (original),86,3
+16. O medicamento foi prescrito por um médico?,item do questionário (original),82,2
+"17. Caso o medicamento tenha sido prescrito por um médico, qual foi a especialidade e o tipo de atendimento da consulta?",item do questionário (original),79,7
+18. Você percebeu algum efeito após o uso do medicamento?,item do questionário (original),82,36
+19. Como você classificaria seu nível de estresse relacionado ao curso?,item do questionário (original),173,4
+20. Você acredita que o estresse ou as exigências do curso influenciam o uso de medicamentos calmantes ou estimulantes?,item do questionário (original),173,3
+21. Como você descreveria seu padrão de sono durante períodos de prova ou alta carga acadêmica?,item do questionário (original),173,4
+"22. Na sua opinião, quais fatores do curso podem levar ao uso desses medicamentos?(Marque as opções que se aplicam)",item do questionário (original),172,33
+23. Você conhece colegas que utilizam medicamentos calmantes ou estimulantes para lidar com demandas acadêmicas?,item do questionário (original),172,3
+"24. Na sua percepção, o uso desses medicamentos entre estudantes da área da saúde é:",item do questionário (original),173,4
+"25. Em média, quantas horas por dia você dedica aos estudos fora das aulas?",item do questionário (original),172,4
+26. Você costuma consumir substâncias estimulantes para estudar ou permanecer acordado?,item do questionário (original),173,17
+27. Você já sentiu necessidade de apoio psicológico durante o curso?,item do questionário (original),173,3
+28. Você já procurou algum tipo de acompanhamento para lidar com estresse ou ansiedade relacionados ao curso?,item do questionário (original),171,10
+29. Você acredita que o seu curso de graduação impacta negativamente sua saúde mental?,item do questionário (original),172,3
+30. Você faz ou já fez uso de alguma substância psicoativa (lícita ou ilícita)?  (Marque todas as opções que se aplicam),item do questionário (original),171,10
+31. Você sente pressão para manter alto desempenho acadêmico durante o curso?,item do questionário (original),173,5
+uso_medicamento,variável derivada,171,2
+med_metilfenidato,variável derivada,80,2
+med_lisdexanfetamina,variável derivada,80,2
+med_alprazolam,variável derivada,80,2
+med_diazepam,variável derivada,80,2
+med_clonazepam,variável derivada,80,2
+med_fluoxetina,variável derivada,80,2
+med_escitalopram,variável derivada,80,2
+med_sertralina,variável derivada,80,2
+med_venlafaxina,variável derivada,80,2
+med_imipramina,variável derivada,80,2
+med_bupropiona,variável derivada,80,2
+med_buspirona,variável derivada,80,2
+med_zolpidem,variável derivada,80,2
+med_quetiapina,variável derivada,80,2
+med_litio,variável derivada,80,2
+med_canabidiol,variável derivada,80,2
+classe_estimulante,variável derivada,80,2
+classe_benzodiazepinico,variável derivada,80,2
+classe_antidepressivo,variável derivada,80,2
+classe_ansiolitico_nao_benzo,variável derivada,80,2
+classe_hipnotico,variável derivada,80,2
+classe_antipsicotico,variável derivada,80,2
+classe_estabilizador_humor,variável derivada,80,2
+classe_canabinoide,variável derivada,80,2
+numero_classes,variável derivada,80,5
+multiclasse,variável derivada,78,2
+perfil_farmacologico,variável derivada,78,4
+inicio_orientacao_medica,variável derivada,78,2
+inicio_colegas_amigos,variável derivada,78,2
+inicio_conta_propria,variável derivada,78,2
+tempo_uso_ord,variável derivada,78,4
+frequencia_uso_ord,variável derivada,77,4
+uso_antes_prova_ord,variável derivada,86,3
+uso_antes_prova,variável derivada,86,2
+prescricao_medica,variável derivada,82,2
+sem_prescricao_medica,variável derivada,82,2
+prescricao_psiquiatra,variável derivada,79,2
+prescricao_neurologista,variável derivada,79,2
+prescricao_clinico,variável derivada,79,2
+atendimento_particular,variável derivada,79,2
+atendimento_sus,variável derivada,79,2
+efeito_concentracao,variável derivada,82,2
+efeito_ansiedade,variável derivada,82,2
+efeito_sono,variável derivada,82,2
+efeito_energia,variável derivada,82,2
+efeito_insonia,variável derivada,82,2
+efeito_taquicardia,variável derivada,82,2
+efeito_humor,variável derivada,82,2
+efeito_nenhum,variável derivada,82,2
+qualquer_efeito_adverso,variável derivada,82,2
+estresse_ord,variável derivada,173,4
+percepcao_influencia_ord,variável derivada,173,3
+sono_alterado,variável derivada,173,2
+sono_menos_4h,variável derivada,173,2
+dificuldade_dormir,variável derivada,173,2
+sono_menos_horas,variável derivada,173,2
+fator_carga_estudos,variável derivada,172,2
+fator_estresse,variável derivada,172,2
+fator_privacao_sono,variável derivada,172,2
+fator_plantoes,variável derivada,172,2
+fator_pressao_desempenho,variável derivada,172,2
+conhece_colegas_uso,variável derivada,153,2
+percepcao_uso_comum_ord,variável derivada,173,4
+horas_estudo_ord,variável derivada,172,4
+consome_cafe,variável derivada,173,2
+consome_energetico,variável derivada,173,2
+consome_cafeina_capsula,variável derivada,173,2
+consome_cha_estimulante,variável derivada,173,2
+nao_consume_estimulante,variável derivada,173,2
+qualquer_estimulante_cotidiano,variável derivada,173,2
+necessidade_apoio,variável derivada,170,2
+procurou_ajuda,variável derivada,171,2
+gap_assistencial,variável derivada,168,2
+impacto_saude_mental_ord,variável derivada,172,3
+impacto_saude_mental_sim,variável derivada,172,2
+substancia_alcool,variável derivada,171,2
+substancia_tabaco,variável derivada,171,2
+substancia_anfetamina_sem_prescricao,variável derivada,171,2
+substancia_cannabis,variável derivada,171,2
+substancia_lsd,variável derivada,171,2
+pressao_ord,variável derivada,173,5
+pressao_alta,variável derivada,173,2
+medicamento_nao_classificado,variável derivada,173,2

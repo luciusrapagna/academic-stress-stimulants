@@ -1,0 +1,52 @@
+﻿Numero,Pergunta,N_valido,N_ausente,Valores_unicos
+1,Carimbo de data/hora,173,0,173
+2,"TERMO DE CONSENTIMENTO LIVRE E ESCLARECIDO (TCLE)
+Você está sendo convidado(a) a participar de uma pesquisa acadêmica sobre o uso de medicamentos calmantes e estimulantes entre estudantes da área da saúde.
+Sua participação é voluntária, podendo desistir a qualquer momento, sem qualquer prejuízo acadêmico ou pessoal.
+Critérios de inclusão 
+Podem participar da pesquisa:
+estudantes maiores de 18 anos
+regularmente matriculados em cursos de graduação da área da saúde
+Esta pesquisa é anônima, não sendo solicitadas informações que permitam sua identificação direta, como nome, e-mail ou número de matrícula.
+Para garantir a validade científica do estudo, o questionário inclui perguntas de caracterização acadêmica e consistência interna das respostas, utilizadas exclusivamente para verificar o enquadramento nos critérios da pesquisa.
+As informações coletadas serão utilizadas exclusivamente para fins científicos, de forma confidencial, em conformidade com a Lei Geral de Proteção de Dados Pessoais – LGPD (Lei nº 13.709/2018). Os resultados serão apresentados apenas de forma agrupada, sem identificação individual dos participantes.
+Ao prosseguir e responder ao questionário, você declara que:
+possui 18 anos ou mais
+está matriculado(a) em curso superior da área da saúde
+as informações fornecidas são verdadeiras
+concorda voluntariamente em participar da pesquisa
+Observação: Caso o Google Forms solicite e-mail automaticamente, informamos que o formulário foi configurado para não registrar esse dado.",173,0,1
+3,1. Faixa etária,173,0,5
+4,2. Gênero,173,0,2
+5,3. Estado civil,173,0,4
+6,4. Possui filhos?,173,0,2
+7,6. Você trabalha para custear seus estudos?,173,0,3
+8,7. Qual é o seu curso de graduação?,173,0,21
+9,8. Em qual período do curso você está atualmente?,173,0,10
+10,9. Você possui alguma formação acadêmica anterior?,173,0,47
+11,10. Você já fez uso de medicamentos calmantes ou estimulantes?,171,2,2
+12,"11. Caso tenha feito uso, qual medicamento utilizou? (Marque todas as opções que se aplicam)",80,93,50
+13,12. Como começou a utilizar esse medicamento?,78,95,9
+14,13. Há quanto tempo você utiliza o medicamento?,78,95,4
+15,"14. Nos últimos 12 meses, com qual frequência você utilizou o medicamento?",77,96,4
+16,15. Você costuma utilizar o medicamento antes de provas?,86,87,3
+17,16. O medicamento foi prescrito por um médico?,82,91,2
+18,"17. Caso o medicamento tenha sido prescrito por um médico, qual foi a especialidade e o tipo de atendimento da consulta?",79,94,7
+19,"18. Você percebeu algum efeito após o uso do medicamento?
+(Marque todas as opções que se aplicam)",82,91,36
+20,19. Como você classificaria seu nível de estresse relacionado ao curso?,173,0,4
+21,20. Você acredita que o estresse ou as exigências do curso influenciam o uso de medicamentos calmantes ou estimulantes?,173,0,3
+22,21. Como você descreveria seu padrão de sono durante períodos de prova ou alta carga acadêmica?,173,0,4
+23,"22. Na sua opinião, quais fatores do curso podem levar ao uso desses medicamentos?(Marque as opções que se aplicam)",172,1,33
+24,23. Você conhece colegas que utilizam medicamentos calmantes ou estimulantes para lidar com demandas acadêmicas?,172,1,3
+25,"24. Na sua percepção, o uso desses medicamentos entre estudantes da área da saúde é:",173,0,4
+26,"25. Em média, quantas horas por dia você dedica aos estudos fora das aulas?",172,1,4
+27,"26. Você costuma consumir substâncias estimulantes para estudar ou permanecer acordado?
+(Marque todas que se aplicam)",173,0,17
+28,27. Você já sentiu necessidade de apoio psicológico durante o curso?,173,0,3
+29,28. Você já procurou algum tipo de acompanhamento para lidar com estresse ou ansiedade relacionados ao curso?,171,2,10
+30,29. Você acredita que o seu curso de graduação impacta negativamente sua saúde mental?  ,172,1,3
+31,30. Você faz ou já fez uso de alguma substância psicoativa (lícita ou ilícita)?  (Marque todas as opções que se aplicam),171,2,10
+32,31. Você sente pressão para manter alto desempenho acadêmico durante o curso?  ,173,0,5
+33,"32. Caso deseje, deixe um comentário ou sugestão sobre o tema do uso de medicamentos calmantes ou estimulantes entre estudantes da área da saúde.",21,152,21
+34,@,0,173,0
