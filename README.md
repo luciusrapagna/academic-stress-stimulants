@@ -1,6 +1,6 @@
 # Academic stress and self-reported stimulant medication exposure among health sciences students: a cross-sectional study
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24928685.svg)](https://doi.org/10.5281/zenodo.24928685)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24928684.svg)](https://doi.org/10.5281/zenodo.24928684)
 
 Analysis code, aggregated results, data dictionary and figures for the study above (manuscript in preparation).
 *Código de análise, resultados agregados, dicionário de variáveis e figuras do estudo (manuscrito em preparação).*
@@ -69,7 +69,7 @@ ORCID: Castro 0009-0006-0668-1558 · Santos 0009-0002-4191-9948 · Lima 0000-000
 
 ## How to cite
 
-Code and aggregated results: https://doi.org/10.5281/zenodo.24928685 (see also `CITATION.cff`).
+Code and aggregated results: https://doi.org/10.5281/zenodo.24928684 (see also `CITATION.cff`).
 
 ## License
 
