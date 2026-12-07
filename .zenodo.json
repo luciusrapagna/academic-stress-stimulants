@@ -4,31 +4,38 @@
   "creators": [
     {
       "name": "de Castro, Nauber Lopes",
-      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil"
+      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil",
+      "orcid": "0009-0006-0668-1558"
     },
     {
       "name": "dos Santos, Evelyn Ferreira",
-      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil"
+      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil",
+      "orcid": "0009-0002-4191-9948"
     },
     {
       "name": "Lima, Lohana da Costa",
-      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil"
+      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil",
+      "orcid": "0000-0001-9448-6694"
     },
     {
       "name": "de Almeida, Alexandre Silva",
-      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil"
+      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil",
+      "orcid": "0000-0002-4062-2504"
     },
     {
       "name": "Cardoso, Carlos Eduardo",
-      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil"
+      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil",
+      "orcid": "0000-0002-1948-600X"
     },
     {
-      "name": "Paiva, Sonia da Silva",
-      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil"
+      "name": "Paiva, Sonia Silva",
+      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil",
+      "orcid": "0000-0002-5195-8679"
     },
     {
       "name": "Rapagnã, Luciano Carvalho",
-      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil"
+      "affiliation": "Faculdade União Araruama de Ensino (UNILAGOS), Curso de Bacharelado em Medicina, Araruama, RJ, Brazil; Universidade Federal Fluminense, Programa de Pós-Graduação em Dinâmica dos Oceanos e da Terra, Niterói, RJ, Brazil",
+      "orcid": "0000-0002-9009-4463"
     }
   ],
   "description": "Python analysis pipeline, aggregated result tables, data dictionary and figures for a cross-sectional questionnaire study (n = 173) of undergraduate health sciences students in Araruama, Brazil, examining the association between perceived academic stress and self-reported stimulant medication exposure. Individual-level data are not included; a de-identified dataset is deposited separately on Zenodo under restricted access and is available on reasonable request.",

@@ -62,7 +62,10 @@ The study followed the ethical principles for research involving human participa
 
 ## Authors
 
-Nauber Lopes de Castro; Evelyn Ferreira dos Santos; Lohana da Costa Lima; Alexandre Silva de Almeida; Carlos Eduardo Cardoso; Sonia da Silva Paiva; Luciano Carvalho Rapagnã — Faculdade União Araruama de Ensino (UNILAGOS), Bachelor of Medicine program, Araruama, RJ, Brazil.
+Nauber Lopes de Castro; Evelyn Ferreira dos Santos; Lohana da Costa Lima; Alexandre Silva de Almeida; Carlos Eduardo Cardoso; Sonia Silva Paiva — Faculdade União Araruama de Ensino (UNILAGOS), Bachelor of Medicine program, Araruama, RJ, Brazil.
+Luciano Carvalho Rapagnã (corresponding author) — UNILAGOS, Bachelor of Medicine program; Universidade Federal Fluminense, Graduate Program in Ocean and Earth Dynamics, Niterói, RJ, Brazil.
+
+ORCID: Castro 0009-0006-0668-1558 · Santos 0009-0002-4191-9948 · Lima 0000-0001-9448-6694 · Almeida 0000-0002-4062-2504 · Cardoso 0000-0002-1948-600X · Paiva 0000-0002-5195-8679 · Rapagnã 0000-0002-9009-4463
 
 ## How to cite
 
