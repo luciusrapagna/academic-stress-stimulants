@@ -58,7 +58,7 @@ Tested with Python 3.12, pandas 3.0, statsmodels 0.15, scipy 1.18, matplotlib 3.
 
 ## Ethics
 
-The study followed the ethical principles for research involving human participants. Participation was voluntary and anonymous, with electronic informed consent; no direct identifiers (name, e-mail, registration number) were collected. Research Ethics Committee: UNILAGOS (CAAE: to be added).
+The study followed the ethical principles for research involving human participants. Participation was voluntary and anonymous, with electronic informed consent; no direct identifiers (name, e-mail, registration number) were collected. Research Ethics Committee: Faculdade União Araruama de Ensino Ltda (UNILAGOS), CAAE 98030126.9.0000.0369.
 
 ## Authors
 
